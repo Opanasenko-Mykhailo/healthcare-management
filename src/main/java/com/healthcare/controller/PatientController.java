@@ -36,6 +36,11 @@ public class PatientController {
         return ResponseEntity.ok(patient); // 200 OK
     }
 
+    @GetMapping
+    public ResponseEntity<List<Patient>> getAllPatients() {
+        return ResponseEntity.ok(patientService.getAllPatients());
+    }
+
     @PutMapping("/{id}")
     public ResponseEntity<Patient> updatePatient(@PathVariable Long id,
                                                  @RequestBody Patient patient) {
