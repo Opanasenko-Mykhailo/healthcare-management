@@ -1,0 +1,23 @@
+Exported ChatGPT conversation logs with all user requests from this session:
+
+1. Generate a complete Spring Boot project with Maven for a Healthcare Management System using Spring Web, Spring Data JPA, Hibernate, MySQL, and Lombok.
+2. Provide Maven dependencies for Spring Boot, Spring Data JPA, Hibernate, Lombok, MySQL connector, and a REST client (like Spring WebClient or RestTemplate) in pom.xml.
+3. Create full pom.xml file.
+4. Let's use gradle instead of maven.
+5. Create JPA entity classes: Patient, Appointment, Medication.
+6. Define repositories for PatientRepository, AppointmentRepository, and MedicationRepository using Spring Data JPA.
+7. Generate service interfaces and implementations for PatientService, AppointmentService, and MedicationService with CRUD operations and necessary validations.
+8. Add business logic to prevent scheduling overlapping appointments for the same patient.
+9. Write REST controllers for managing patients, appointments, and medications with standard CRUD endpoints.
+10. Include endpoints to: search patients by name, list upcoming appointments, list medications for a patient.
+11. Return proper HTTP status codes: 201 for created, 404 for not found, 400 for validation errors, 200 for success.
+12. Integrate with Google Maps API to provide directions to medical facilities. Write a service that takes an address and returns directions using Google Maps REST API.
+13. Add an endpoint in the controller to get directions to a clinic given a patient’s location and clinic address.
+14. Provide application.properties configuration for connecting to a local MySQL database named healthcare\_db with username ‘root’ and password ‘password’.
+15. Write unit tests for all service classes using JUnit 5 and Mockito.
+16. Write integration tests for REST controllers using MockMvc.
+17. Ensure test coverage above 80%.
+18. Add Jacoco plugin configuration in Gradle for coverage reporting. Add Checkstyle plugin configuration for code style enforcement.
+19. Generate README.md with a description of the Healthcare Management System, setup instructions, all REST endpoints, and example requests/responses. Add a feedback section in README about using AI: ease, time spent, readiness of generated code, challenges, and useful prompts learned.
+20. Export all ChatGPT conversation logs into chat.log.
+21. Write all my requests.
